@@ -18,7 +18,7 @@ Ehsanul Haque Anas | EHA | QA Tester | End-to-end testing, bug triaging
 
 <p>Let me know if you’d like to adjust anything further!</p></body></html><!--EndFragment-->
 </body>
-</html>**Book-vibee Wiki**
+</html>Book-vibee Wiki
 
 **Project Overview**
 
