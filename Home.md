@@ -1,7 +1,8 @@
 **Project Overview**
 
 **Meeting Link:** [Google meet](https://meet.google.com/mov-ncfm-pyb)
-**Date:** February 19, 2025  
+
+**Date:** February 17, 2025  
 **Time Duration:** 2 hours 40 minutes
 
 **Member Details**
