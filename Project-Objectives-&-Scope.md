@@ -1,7 +1,7 @@
 ## Meeting Details
 - **Platform:** [Google meet](https://meet.google.com/dpq-vzrv-nuw)
 - **Date:** March 4 , 2025  
-- **Duration:** 2 hours 40 minutes 
+- **Duration:** 1 hours 50 minutes 
 
 ### Objectives
 - Develop a responsive and user-friendly web application.
