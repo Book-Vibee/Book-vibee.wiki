@@ -1,7 +1,7 @@
 ## Meeting Details
 - **Platform:** [Google meet](https://meet.google.com/vsj-xiax-nqa)  
 - **Date:** February 17, 2025  
-- **Duration:** 2 hours 40 minutes 
+- **Duration:** 1 hours 20 minutes 
 ## 🛠️ Development Tools
 
 | Area         | Technology / Tool      | Purpose                                   |
