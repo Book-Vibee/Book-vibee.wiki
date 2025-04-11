@@ -1,4 +1,3 @@
-# Project Objectives & Scope
 ## Meeting Details
 - **Platform:** [Google meet](https://meet.google.com/dpq-vzrv-nuw)
 - **Date:** March 4 , 2025  
